@@ -43,7 +43,7 @@
 ---
 
 ### 📫 Связь
-- GitHub: https://github.com/ТВОЙ_USERNAME
+- GitHub: https://github.com/AzizIo
 - Telegram: bzioz
 
 ---
